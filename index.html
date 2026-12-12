@@ -4,57 +4,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Web Page</title>
+    <title>LearnHub | Learn Today, Lead Tomorrow</title>
+    <meta name="description" content="LearnHub offers practical courses, study resources, and expert guidance for a brighter future.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <header>
-        <nav>
-         <img src="./images/logo.png" alt="logo" width="80" height="80">
+        <nav aria-label="Main navigation">
+         <a class="brand" href="#home" aria-label="LearnHub home">
+            <img src="./images/logo.png" alt="" width="72" height="72">
+            <span>Learn<span>Hub.</span></span>
+         </a>
          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Service</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#service">Courses</a></li>
+            <li><a href="#contact">Contact</a></li>
          </ul>
         </nav>
     </header>
 
     <!-- home page section one -->
-    <section class="home_section">
+    <section class="home_section" id="home">
         <img src="./images/Banner.png" alt="Hero image">
+    </section>
+
+    <!-- courses section -->
+    <section class="courses_section" id="service">
+        <div class="section-heading">
+            <p class="eyebrow">Explore LearnHub</p>
+            <h2>What will you learn today?</h2>
+            <p>Choose practical skills and learn at your own pace.</p>
+        </div>
+        <div class="course-grid">
+            <article class="course-card">
+                <div class="course-icon" aria-hidden="true">&lt;/&gt;</div>
+                <h3>Programming</h3>
+                <p>Build websites and applications with practical coding lessons.</p>
+                <a href="#contact">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+                <div class="course-icon" aria-hidden="true">∑</div>
+                <h3>Mathematics</h3>
+                <p>Strengthen your fundamentals with simple, clear explanations.</p>
+                <a href="#contact">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+                <div class="course-icon" aria-hidden="true">◎</div>
+                <h3>Science</h3>
+                <p>Discover concepts through real examples and guided learning.</p>
+                <a href="#contact">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+        </div>
     </section>
     
     <!-- about section -->
-     <section class="about_section">
+     <section class="about_section" id="about">
         <div>
            <img src="./images/sample.png" alt="about Icon" >
         </div>
         <div>                
             <h2> About Us</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet, inventore commodi deleniti animi perspiciatis nulla hic? Quas sed ipsa nesciunt quis minus qui repellat, similique accusamus eligendi aut! Omnis, molestias.</p>
-            <button>learn more</button>
+            <p>LearnHub is a student-focused learning platform that provides practical courses, hands-on projects, and clear guidance to help learners build real-world technology skills. Our goal is to make learning simple, engaging, and accessible for everyone.</p>
+            <a class="learn-more" href="#service">Explore courses</a>
         </div>
      </section>
 
     <!-- Footer -->
-    <footer>
+    <footer id="contact">
         <div class="footer-container">
 
            <div class="footer-about">
                <h2>Learn<span>Hub.</span></h2>
                <p>
                   Learn today.Build Tomorrow.
-                  Make your future Birghter with Technology.
+                 Make your future brighter with technology.
+                 Explore practical courses, build real projects, and grow your skills with LearnHub.
                 </p>
             </div>
 
-            <div class="footer-links">
+            <div class="footer-links" id="service">
               <h3>Quick Links</h3>
-              <a href="#">Home</a>
-              <a href="#">About</a>
-              <a href="#">Courses</a>
-              <a href="#">Contact</a>
+              <a href="#home">Home</a>
+              <a href="#about">About</a>
+              <a href="#service">Courses</a>
+              <a href="#contact">Contact</a>
             </div>
 
             <div class="footer-contact">
@@ -67,7 +104,7 @@
          </div>
 
         <div class="copyright">
-          <p>© 2026 Student Learning Hub. All Rights Reserved.</p>
+          <p>&copy; 2026 Student Learning Hub. All Rights Reserved.</p>
         </div>
     </footer>
 
